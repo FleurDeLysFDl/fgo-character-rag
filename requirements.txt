@@ -1,0 +1,8 @@
+requests
+beautifulsoup4
+lxml
+tqdm
+langchain
+langchain-community
+faiss-cpu
+sentence-transformers

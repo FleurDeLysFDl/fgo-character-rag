@@ -1,0 +1,36 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# 测试 / 工具缓存
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# 环境变量（勿提交密钥）
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+*.swp
+*.swo
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 可选：数据集很大时取消下一行注释，避免把整库 JSON 推进 Git（可用 Git LFS 或单独分发）
+# data/raw/fgo.json
